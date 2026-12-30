@@ -1,0 +1,17 @@
+
+{
+  "expo": {
+    "name": "SUPER SOLDIER",
+    "slug": "super-soldier",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.supersoldier.fitness",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#090D16"
+      }
+    }
+  }
+}
